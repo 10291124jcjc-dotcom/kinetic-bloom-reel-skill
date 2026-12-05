@@ -1,0 +1,23 @@
+{
+  "mode": "neon_stack",
+  "palette": "neon_thermal",
+  "petals": 12,
+  "bloom_cycles": 3,
+  "color_cycles": 2,
+  "bg_top": [0.020, 0.024, 0.058],
+  "bg_bottom": [0.042, 0.028, 0.092],
+  "dark_mode": true,
+  "glow_strength": 0.45,
+  "cam_pos": [0.0, 0.04, 4.35],
+  "cam_target": [0.0, -0.02, 0.0],
+  "focal": 2.40,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "loop_seconds": 7.0,
+  "loop_repeats": 4,
+  "ssaa_edges": true,
+  "audio_mood": "obsidian_pulse",
+  "wallpaper_t": 0.18,
+  "seed": 204
+}

@@ -1,0 +1,19 @@
+{
+  "mode": "bloom_flower",
+  "palette": "teknosis_bloom",
+  "petals": 12,
+  "bloom_cycles": 3,
+  "color_cycles": 2,
+  "bg_top": [0.815, 0.848, 0.905],
+  "bg_bottom": [0.835, 0.862, 0.915],
+  "dark_mode": false,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "loop_seconds": 7.0,
+  "loop_repeats": 4,
+  "ssaa_edges": true,
+  "audio_mood": "berlin_dream",
+  "wallpaper_t": 0.04,
+  "seed": 108
+}
